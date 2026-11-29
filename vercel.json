@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "installCommand": "command -v unzip || dnf install -y unzip",
+  "buildCommand": "unzip -o -q sulaymaniyah-drive-web.zip -d dist",
+  "outputDirectory": "dist"
+}
